@@ -3,11 +3,15 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "repro": "node repro.mjs rspack",
-    "webpack": "node repro.mjs webpack"
+    "options": "rspack build -c 'C#/options/config.mjs'",
+    "options:webpack": "webpack -c 'C#/options/config.mjs'",
+    "resource": "rspack build -c 'C#/resource/config.mjs'",
+    "resource:webpack": "webpack -c 'C#/resource/config.mjs'"
   },
   "devDependencies": {
+    "@rspack/cli": "2.3.6",
     "@rspack/core": "2.3.6",
-    "webpack": "5.113.0"
+    "webpack": "5.113.0",
+    "webpack-cli": "6.0.1"
   }
 }
