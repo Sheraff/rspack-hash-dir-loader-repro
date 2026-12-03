@@ -27,3 +27,5 @@ webpack 5.113.0
   importModule('!!' + this.resourcePath)     OK
   importModule('!!' + this.resource)         OK
 ```
+
+Upstream issue: https://github.com/web-infra-dev/rspack/issues/17066
