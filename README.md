@@ -19,7 +19,7 @@ rspack 2.3.6
   loader under C#/, options { a: 1 }         ERROR "× Can't resolve loader '<repo>/C??ruleSet[1].rules[0].use[0]#/options-loader.cjs' in '<repo>/C#'"
   loader under C#/, options 'a=1'            ERROR "× Can't resolve loader '<repo>/C?a=1#/options-loader.cjs' in '<repo>/C#'"
   importModule('!!' + this.resourcePath)     OK
-  importModule('!!' + this.resource)         ERROR "× Module not found: Can't resolve '<repo>/C​#/src/value.js' in '<repo>/C#/src'"
+  importModule('!!' + this.resource)         ERROR "× Module not found: Can't resolve '<repo>/C\u200b#/src/value.js' in '<repo>/C#/src'"
 webpack 5.113.0
   loader under C#/, no options               OK {}
   loader under C#/, options { a: 1 }         OK {"a":1}
