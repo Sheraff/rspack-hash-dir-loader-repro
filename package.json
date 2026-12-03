@@ -1,0 +1,13 @@
+{
+  "name": "rspack-hash-dir-loader-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs rspack",
+    "webpack": "node repro.mjs webpack"
+  },
+  "devDependencies": {
+    "@rspack/core": "2.3.6",
+    "webpack": "5.113.0"
+  }
+}
